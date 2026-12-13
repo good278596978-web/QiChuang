@@ -1,0 +1,5 @@
+.DS_Store
+*.zip
+*.app/
+.build/
+Previews/rail-*.png
